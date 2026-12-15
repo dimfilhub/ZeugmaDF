@@ -50,7 +50,7 @@ Optional: [7-Zip](https://www.7-zip.org) (`brew install sevenzip`) adds password
 
 ## Report a problem or ask for something
 
-Please use **[Issues](../../issues/new/choose)**:
+Please use **[Issues](../../issues/new/choose)** (needs a free GitHub account):
 
 - **Bug report:** say what you did, what you expected and what happened. Include the version from *Options → About* (or the title of the F1 help) and your macOS version.
 - **Feature request:** describe what you want to do and why. Ideas for how it could work are welcome, but the need matters most.
