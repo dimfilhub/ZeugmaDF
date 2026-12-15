@@ -1,0 +1,40 @@
+name: Feature request
+description: Suggest a change or something new
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        What you want to get done matters most. Ideas for how it could work are welcome too.
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you want to do?
+      description: Describe the task or problem, and what gets in the way today.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could it work?
+      description: Optional. A key, a menu item, a dialog, how it behaves in Norton Commander or another file manager.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part is it about?
+      options:
+        - Panels and file operations
+        - Archives (zip, 7z, rar, tar)
+        - Command line
+        - Network shares
+        - Viewer or editor
+        - Retro disk images and emulators
+        - Menus, dialogs or configuration
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What do you do now instead?
+      description: Optional. A workaround, or another tool you use for this.

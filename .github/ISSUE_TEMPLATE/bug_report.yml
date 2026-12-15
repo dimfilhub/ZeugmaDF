@@ -1,0 +1,66 @@
+name: Bug report
+description: Something does not work, or works differently than it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. A few details make a bug much easier to find.
+        Please don't paste private paths or file names; a short made-up example is fine.
+  - type: input
+    id: version
+    attributes:
+      label: ZeugmaDF version
+      description: From Options → About, or the title of the F1 help (for example 0.10.0 build 20261215.1122).
+      placeholder: "0.10.0 (build 20261215.1122)"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and Mac
+      description: For example "macOS 15.2, Apple silicon" or "macOS 14.7, Intel".
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where does it happen?
+      options:
+        - Panels and file operations
+        - Archives (zip, 7z, rar, tar)
+        - Command line
+        - Network shares
+        - Viewer or editor
+        - Retro disk images and emulators
+        - Menus, dialogs or configuration
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include any error message, word for word.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be repeated?
+      description: The keys or menu items you used, step by step.
+      placeholder: |
+        1. Select two archives
+        2. Press Option-F8
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Is 7-Zip or RAR installed? Does it only happen with one kind of file or disk image? Screenshots help.
